@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "id": "synthetic-record-1",
+      "direction": "Inbound",
+      "sessionId": "synthetic-session",
+      "telephonySessionId": "synthetic-telephony-session",
+      "from": {"phoneNumber": "+1 555 010 1000"},
+      "to": {"phoneNumber": "+1 555 010 2000"},
+      "recording": {
+        "id": "synthetic-recording-1",
+        "type": "Automatic",
+        "contentUri": "/synthetic/content"
+      }
+    }
+  ]
+}
